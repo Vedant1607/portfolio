@@ -6,7 +6,7 @@ import { JourneyItem } from "./journey-item";
 
 export function Journey() {
   return (
-    <section id="journey" aria-labelledby="journey-title" className="scroll-mt-24 border-b border-white/10 px-6 py-16 sm:px-10 sm:py-20 lg:px-16">
+    <section id="journey" aria-labelledby="journey-title" className="scroll-mt-24 border-b border-white/10 px-6 py-20 sm:px-10 sm:py-24 lg:px-16">
       <div className="mx-auto max-w-6xl">
         <HeroMotion>
           <div className="max-w-3xl">

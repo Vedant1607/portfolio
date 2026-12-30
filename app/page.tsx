@@ -1,4 +1,5 @@
 import { HeroSection } from "@/components/hero/hero-section";
+import { ContactSection } from "@/components/contact/contact-section";
 import { Journey } from "@/components/journey/journey";
 import { SiteNavigation } from "@/components/navigation/site-navigation";
 import { Projects } from "@/components/projects/projects";
@@ -16,12 +17,7 @@ export default function Home() {
         <Projects />
         <Stats />
       </main>
-      <footer id="resume" className="border-t border-white/10 px-6 py-8 sm:px-10 lg:px-16">
-        <div className="mx-auto flex max-w-6xl flex-col gap-2 text-sm text-slate-400 sm:flex-row sm:items-center sm:justify-between">
-          <p className="font-mono text-xs uppercase tracking-[0.18em] text-slate-500">Vedant Sinha / Developer Portfolio</p>
-          <p>Resume download will be added with the complete portfolio.</p>
-        </div>
-      </footer>
+      <ContactSection />
     </div>
   );
 }
